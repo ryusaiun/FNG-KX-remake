@@ -434,37 +434,7 @@ spriteTypes = {
 		}
 		legacy_lazy_load = no
 	}	
-	SpriteType = {
-		name = "GFX_goal_GXC_absolute_freedom_in_education_shine"
-		texturefile = "gfx/interface/goals/MQ_GXC/GXC_absolute_freedom_in_education.png"
-		effectFile = "gfx/FX/buttonstate.lua"
-		animation = {
-			animationmaskfile = "gfx/interface/goals/MQ_GXC/GXC_absolute_freedom_in_education.png"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = -90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 }
-		}
-
-		animation = {
-			animationmaskfile = "gfx/interface/goals/MQ_GXC/GXC_absolute_freedom_in_education.png"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = 90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 }
-		}
-		legacy_lazy_load = no
-	}	
+		
 	SpriteType = {
 		name = "GFX_goal_QIE_chang_xin_shen_hui_jiu_ji_shine"
 		texturefile = "gfx/interface/goals/MQ_QIE/QIE_chang_xin_shen_hui_jiu_ji.png"
@@ -496,68 +466,8 @@ spriteTypes = {
 		}
 		legacy_lazy_load = no
 	}	
-	SpriteType = {
-		name = "GFX_goal_GXC_pursuing_a_federal_democracy_shine"
-		texturefile = "gfx/interface/goals/MQ_GXC/GXC_pursuing_a_federal_democracy.png"
-		effectFile = "gfx/FX/buttonstate.lua"
-		animation = {
-			animationmaskfile = "gfx/interface/goals/MQ_GXC/GXC_pursuing_a_federal_democracy.png"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = -90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 }
-		}
-
-		animation = {
-			animationmaskfile = "gfx/interface/goals/MQ_GXC/GXC_pursuing_a_federal_democracy.png"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = 90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 }
-		}
-		legacy_lazy_load = no
-	}	
-	SpriteType = {
-		name = "GFX_goal_GXC_a_multi_partisan_democracy_shine"
-		texturefile = "gfx/interface/goals/MQ_GXC/GXC_a_multi_partisan_democracy.png"
-		effectFile = "gfx/FX/buttonstate.lua"
-		animation = {
-			animationmaskfile = "gfx/interface/goals/MQ_GXC/GXC_a_multi_partisan_democracy.png"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = -90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 }
-		}
-
-		animation = {
-			animationmaskfile = "gfx/interface/goals/MQ_GXC/GXC_a_multi_partisan_democracy.png"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = 90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 }
-		}
-		legacy_lazy_load = no
-	}	
+		
+		
 	SpriteType = {
 		name = "GFX_goal_QIE_wei_guang_dong_da_kai_da_men_shine"
 		texturefile = "gfx/interface/goals/MQ_QIE/QIE_wei_guang_dong_da_kai_da_men.png"

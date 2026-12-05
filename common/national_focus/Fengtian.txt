@@ -956,7 +956,7 @@ focus_tree = {
 		icon = GFX_goal_MON_Peoples_Constitution
 		cost = 8
 		x = 5
-		y = 23
+		y = 65
 		ai_will_do = { factor = 80 }
 		available = {
 			always = no
@@ -1564,11 +1564,8 @@ focus_tree = {
 		id = FNG_The_Ultimatum
 		icon = GFX_focus_AST_war_japan
 		cost = 8
-		mutually_exclusive = {
-			focus = FNG_panasian_china
-		}
-		x = 35
-		y = 23
+		x = 50
+		y = 10
 		ai_will_do = { 
 			factor = 80 
 			modifier = {
@@ -1882,7 +1879,7 @@ focus_tree = {
 		icon = GFX_goal_RUS_Strengthen_Presidential_Powers
 		cost = 8
 		x = 0
-		y = 28
+		y = 60
 		available = {
 			always = no
 		}		
@@ -2033,7 +2030,7 @@ focus_tree = {
 			has_completed_focus = FNG_The_Ultimatum
 		}
 		x = 10
-		y = 23
+		y = 60
 		ai_will_do = { factor = 80 }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus FNG_A_Chinese_Napoleon"
@@ -4134,7 +4131,7 @@ focus_tree = {
 	focus = {
 		id = FNG_Reverse_Engineering_Efforts
 		icon = GFX_goal_generic_design_equipment_standards
-		cost = 10
+		cost = 3
 		prerequisite = {
 			focus = FNG_Expand_the_Shenyang_Aerodrome
 		}
@@ -4400,7 +4397,7 @@ focus_tree = {
 		}
 		bypass = { hidden_trigger = { has_global_flag = MON_FNG_new_mandate_enforced } }
 		x = 24
-		y = 23
+		y = 60
 		ai_will_do = { factor = 90 }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus FNG_rebirth_of_the_dragon_throne"
@@ -4503,18 +4500,10 @@ focus_tree = {
 		id = FNG_yamato_dynasty
 		icon = GFX_goal_JAP_Kakushinha
 		cost = 8
-		prerequisite = { focus = FNG_own_the_libtards }
-		prerequisite = { focus = FNG_imperial_examinations }
-		prerequisite = { focus = FNG_question_of_nobility }
-		mutually_exclusive = {
-			focus = FNG_ming_dynasty
-			focus = FNG_qing_dynasty
-		}
 		available = { has_country_flag = FNG_japanese_emperor }
 		bypass = { hidden_trigger = { has_country_flag = FNG_japanese_emperor } }
-		x = 0
-		y = 3
-		relative_position_id = FNG_rebirth_of_the_dragon_throne
+		x = 42
+		y = 18
 		ai_will_do = { factor = 90 }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus FNG_yamato_dynasty"
@@ -5054,188 +5043,6 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	
-	### Concordia association extra ###
-	
-	focus = {
-		id = FNG_panasian_china
-		icon = GFX_goal_ANQ_panasian
-		cost = 8
-		available = {
-			always = no
-			has_country_leader = {
-				name = "Yang Yuting"
-				ruling_only = yes
-			}
-		}
-		mutually_exclusive = {
-			focus = FNG_The_Ultimatum
-		}
-		x = 30
-		y = 23
-		ai_will_do = { factor = 90 }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus FNG_panasian_china"
-			custom_effect_tooltip = FNG_no_more_bickering_an_shiet_lah
-			set_country_flag = FNG_no_more_bickering_an_shiet_lah_flag
-			clr_country_flag = FNG_communications_clique_active
-			clr_country_flag = FNG_recovery_league_active
-			clr_country_flag = FNG_zhang_clique_active
-			hidden_effect = { country_event = fngsystem.1000 }
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-	}
-	focus = {
-		id = FNG_sino_japanese_currency_union
-		icon = GFX_goal_JAP_yen_2
-		cost = 5
-		prerequisite = { focus = FNG_panasian_china }
-		x = -1
-		y = 1
-		relative_position_id = FNG_panasian_china
-		ai_will_do = { factor = 80 }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus FNG_sino_japanese_currency_union"
-			swap_ideas = {
-				remove_idea = FNG_Japanese_Economic_Union_3
-				add_idea = FNG_Japanese_Economic_Union_4
-			}
-		}
-		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
-	}
-	focus = {
-		id = FNG_exploit_mineral_wealth
-		icon = GFX_goal_MON_dev_chinese_industry
-		cost = 5
-		prerequisite = { focus = FNG_panasian_china }
-		x = 0
-		y = 2
-		relative_position_id = FNG_panasian_china
-		ai_will_do = { factor = 90 }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus FNG_exploit_mineral_wealth"
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FNG
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
-				}
-				add_resource = {
-					type = steel
-					amount = 36
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FNG
-					free_building_slots = {
-						building = industrial_complex
-						size > 0
-						include_locked = yes
-					}
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-				add_resource = {
-					type = aluminium
-					amount = 24
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FNG
-					free_building_slots = {
-						building = industrial_complex
-						size > 0
-						include_locked = yes
-					}
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-				add_resource = {
-					type = tungsten
-					amount = 24
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FNG
-					free_building_slots = {
-						building = industrial_complex
-						size > 0
-						include_locked = yes
-					}
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-				add_resource = {
-					type = chromium
-					amount = 24
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FNG
-					free_building_slots = {
-						building = industrial_complex
-						size > 0
-						include_locked = yes
-					}
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-				add_resource = {
-					type = oil
-					amount = 24
-				}
-			}
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-	}
-	focus = {
-		id = FNG_integrate_the_kwantung_army2
-		icon = GFX_TRM_Rising_Sun_Russia
-		cost = 5
-		prerequisite = { focus = FNG_panasian_china }
-		x = 1
-		y = 1
-		relative_position_id = FNG_panasian_china
-		ai_will_do = { factor = 90 }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus FNG_integrate_the_kwantung_army2"
-			set_temp_variable = { CAPOP = 5 }
-			FNG_CAPOP = yes
-			swap_ideas = {
-				remove_idea = FNG_The_Kwantung_Army
-				add_idea = FNG_kwantung_army_integration
-			}
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-	}
 	#Negotiated Unification
 	
 	#Fed Coalition
@@ -5248,7 +5055,7 @@ focus_tree = {
 			has_completed_focus = FNG_The_Ultimatum
 		}
 		x = 17
-		y = 23
+		y = 60
 		ai_will_do = { factor = 80 }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus FNG_Building_the_Road_to_Federalism"
@@ -5476,9 +5283,9 @@ focus_tree = {
 	focus = {
 		id = FNG_Harmony_Difference # 和而不同
 		icon = GFX_goal_China_GRA
-		x = 10
-		y = 10
-		cost = 10
+		x = 22
+		y = 18
+		cost = 3
 		available = {
 			always = no
 		}		
@@ -5495,7 +5302,7 @@ focus_tree = {
 		relative_position_id = FNG_Harmony_Difference
 		x = -2
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Harmony_Difference
@@ -5513,7 +5320,7 @@ focus_tree = {
 		relative_position_id = FNG_Harmony_Difference
 		x = 2
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Harmony_Difference
@@ -5531,7 +5338,7 @@ focus_tree = {
 		relative_position_id = FNG_Common_Charter
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Common_Charter
@@ -5549,7 +5356,7 @@ focus_tree = {
 		relative_position_id = FNG_Common_Charter
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Common_Charter
@@ -5566,7 +5373,7 @@ focus_tree = {
 		relative_position_id = FNG_Reorganize_Governorship
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Reorganize_Governorship
@@ -5584,7 +5391,7 @@ focus_tree = {
 		relative_position_id = FNG_Reorganize_Governorship
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Reorganize_Governorship
@@ -5603,7 +5410,7 @@ focus_tree = {
 		relative_position_id = FNG_States_Before_Federation
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_States_Before_Federation
@@ -5623,7 +5430,7 @@ focus_tree = {
 		relative_position_id = FNG_Permanent_Federal_Conference
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Permanent_Federal_Conference
@@ -5644,7 +5451,7 @@ focus_tree = {
 		relative_position_id = FNG_Military_Civilian_Division
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Military_Civilian_Division
@@ -5666,7 +5473,7 @@ focus_tree = {
 		relative_position_id = FNG_Local_Revenue_Survey
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Local_Revenue_Survey
@@ -5683,7 +5490,7 @@ focus_tree = {
 		relative_position_id = FNG_Local_Revenue_Survey
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Local_Revenue_Survey
@@ -5702,7 +5509,7 @@ focus_tree = {
 		relative_position_id = FNG_Jin_Yue_Experience
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Jin_Yue_Experience
@@ -5719,7 +5526,7 @@ focus_tree = {
 		relative_position_id = FNG_Jin_Yue_Experience
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Jin_Yue_Experience
@@ -5737,7 +5544,7 @@ focus_tree = {
 		relative_position_id = FNG_Foreign_Investment
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Local_Revenue_Survey
@@ -5755,7 +5562,7 @@ focus_tree = {
 		relative_position_id = FNG_County_Councils
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Jin_Yue_Experience
@@ -5770,9 +5577,9 @@ focus_tree = {
 	focus = {
 		id = FNG_Restore_Old_Capital # 光复旧京
 		icon = GFX_goal_China_five_races_flag
-		x = 19
-		y = 10
-		cost = 10
+		x = 32
+		y = 18
+		cost = 3
 		available = {
 			always = no
 		}
@@ -5789,7 +5596,7 @@ focus_tree = {
 		relative_position_id = FNG_Restore_Old_Capital
 		x = -2
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Restore_Old_Capital
@@ -5806,7 +5613,7 @@ focus_tree = {
 		relative_position_id = FNG_Restore_Old_Capital
 		x = 0
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Restore_Old_Capital
@@ -5824,7 +5631,7 @@ focus_tree = {
 		relative_position_id = FNG_Restore_Old_Capital
 		x = 2
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Restore_Old_Capital
@@ -5843,7 +5650,7 @@ focus_tree = {
 		relative_position_id = FNG_First_Party_in_New_Parliament
 		x = 0
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Recruit_Zhili_Old_Officials
@@ -5867,7 +5674,7 @@ focus_tree = {
 		relative_position_id = FNG_Pacify_Nation_Benefit_People
 		x = -2
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Pacify_Nation_Benefit_People
@@ -5885,7 +5692,7 @@ focus_tree = {
 		relative_position_id = FNG_Pacify_Nation_Benefit_People
 		x = 0
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Pacify_Nation_Benefit_People
@@ -5903,7 +5710,7 @@ focus_tree = {
 		relative_position_id = FNG_Pacify_Nation_Benefit_People
 		x = 2
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Pacify_Nation_Benefit_People
@@ -5920,7 +5727,7 @@ focus_tree = {
 		relative_position_id = FNG_Wangdao_Alliance
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Wangdao_Alliance
@@ -5937,7 +5744,7 @@ focus_tree = {
 		relative_position_id = FNG_Wangdao_Alliance
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Wangdao_Alliance
@@ -5958,7 +5765,7 @@ focus_tree = {
 		relative_position_id = FNG_New_Citizen_Movement
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_New_Citizen_Movement
@@ -5979,7 +5786,7 @@ focus_tree = {
 		relative_position_id = FNG_Renew_Livelihood_Study_Society
 		x = 1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Renew_Livelihood_Study_Society
@@ -5996,7 +5803,7 @@ focus_tree = {
 		relative_position_id = FNG_Establish_Local_Maintenance_Associations
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Establish_Local_Maintenance_Associations
@@ -6016,7 +5823,7 @@ focus_tree = {
 		relative_position_id = FNG_Grain_Price_Relief
 		x = -1
 		y = 1
-		cost = 10
+		cost = 3
 
 		prerequisite = {
 			focus = FNG_Adopt_Houzheng_Experience
@@ -6030,4 +5837,2801 @@ focus_tree = {
 			add_stability = 0.04
 		}
 	}	
+
+	#大帅统一路线
+	focus = {
+		id = FNG_From_Rags_to_Riches # 起潦倒，终富贵
+		icon = GFX_goal_FNG_grand_marshal_alt
+		x = 10
+		y = 10
+		cost = 3
+		available = {
+			always = no
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = FNG_Confucius_Needs_a_Backbone # 圣人也得有个靠山
+		icon = GFX_goal_QIE_ru_jia_dao_de_jiao_yu
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_From_Rags_to_Riches
+		}
+		mutually_exclusive = {
+			focus = FNG_I_Know_Three_Principles
+		}
+
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = FNG_I_Know_Three_Principles # 三民主义，我也懂
+		icon = GFX_focus_HKG_Praise_Sun
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_From_Rags_to_Riches
+		}
+		mutually_exclusive = {
+			focus = FNG_Confucius_Needs_a_Backbone
+		}
+
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = FNG_Mindeism # 民德主义，这挺好
+		icon = GFX_goal_SQI_confucianism
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = -2
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Confucius_Needs_a_Backbone
+			focus = FNG_I_Know_Three_Principles
+		}
+
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = FNG_Set_Rules_for_the_Nation # 给天下立个章程
+		icon = GFX_goal_QIE_ai_gup_zhu_yi_jiao_yi
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 0
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Confucius_Needs_a_Backbone
+			focus = FNG_I_Know_Three_Principles
+		}
+
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = FNG_Heroes_Gather_Together # 各路英雄来坐席
+		icon = GFX_goal_QIE_roc_election
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 2
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Confucius_Needs_a_Backbone
+			focus = FNG_I_Know_Three_Principles
+		}
+
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = FNG_Everyone_Has_a_Gun # 人人都有枪，个个是好汉
+		icon = GFX_goal_FNG_Military_Man
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = -1
+		y = 3
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Mindeism
+		}
+		prerequisite = {
+			focus = FNG_Set_Rules_for_the_Nation
+		}
+		prerequisite = {
+			focus = FNG_Heroes_Gather_Together
+		}
+		mutually_exclusive = {
+			focus = FNG_Disband_and_Retain
+		}
+
+		completion_reward = {
+			add_army_experience = 15
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = FNG_Disband_and_Retain # 该散散，该留留
+		icon = GFX_goal_FNG_Anti_Shikai
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 1
+		y = 3
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Mindeism
+		}
+		prerequisite = {
+			focus = FNG_Set_Rules_for_the_Nation
+		}
+		prerequisite = {
+			focus = FNG_Heroes_Gather_Together
+		}
+		mutually_exclusive = {
+			focus = FNG_Everyone_Has_a_Gun
+		}
+
+		completion_reward = {
+			add_army_experience = 15
+			add_political_power = 35
+		}
+	}
+
+	focus = {
+		id = FNG_Let_the_People_Live_in_Peace # 让百姓吃口安稳饭
+		icon = GFX_goal_QIE_nong_ye_wei_ben
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = -2
+		y = 4
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Everyone_Has_a_Gun
+			focus = FNG_Disband_and_Retain
+		}
+
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 35
+		}
+	}
+
+	focus = {
+		id = FNG_Modern_Education # 新式教育，该办就办
+		icon = GFX_goal_QIE_xin_gong_ming_dian_fan
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 0
+		y = 4
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Everyone_Has_a_Gun
+			focus = FNG_Disband_and_Retain
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = FNG_modern_education_bonus
+				bonus = 0.5
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+
+	focus = {
+		id = FNG_Set_Up_the_Household # 把家底都置办起来
+		icon = GFX_goal_GXC_reopen_the_guangdong_mint
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 2
+		y = 4
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Everyone_Has_a_Gun
+			focus = FNG_Disband_and_Retain
+		}
+
+		completion_reward = {
+			add_political_power = 35
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				provinces = {
+					XX
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = FNG_Roads_to_Every_Home # 把路修到家门口
+		icon = GFX_goal_generic_construct_infrastructure
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = -1
+		y = 5
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Let_the_People_Live_in_Peace
+		}
+		prerequisite = {
+			focus = FNG_Modern_Education
+		}
+		prerequisite = {
+			focus = FNG_Set_Up_the_Household
+		}
+
+		completion_reward = {
+			add_political_power = 35
+		}
+	}
+
+	focus = {
+		id = FNG_Trade_with_East_and_West # 东洋西洋都来做买卖
+		icon = GFX_goal_QIE_guo_jia_she_hui
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 1
+		y = 5
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Let_the_People_Live_in_Peace
+		}
+		prerequisite = {
+			focus = FNG_Modern_Education
+		}
+		prerequisite = {
+			focus = FNG_Set_Up_the_Household
+		}
+
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = FNG_A_Cup_of_Wine_and_Great_Wind # 浊酒一杯歌大风
+		icon = GFX_goal_FNG_Gaozu
+		relative_position_id = FNG_From_Rags_to_Riches
+		x = 0
+		y = 6
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Roads_to_Every_Home
+		}
+		prerequisite = {
+			focus = FNG_Trade_with_East_and_West
+		}
+
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.10
+			add_war_support = 0.10
+		}
+	}	
+	# 交通系重建路线
+	focus = {
+		id = FNG_Crossroad_Transport # 阡陌交通
+		icon = GFX_BAY_RAILWAYS
+		x = 22
+		y = 10
+		cost = 3
+		available = {
+			always = no
+		}
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Audit_Provincial_Finances # 调查各省财政
+		icon = GFX_goal_NFA_Assembly_Under_Check
+		relative_position_id = FNG_Crossroad_Transport
+		x = -2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Crossroad_Transport
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Government_As_Machine # 政府当如机器
+		icon = GFX_goal_ATH_engineering
+		relative_position_id = FNG_Crossroad_Transport
+		x = 0
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Crossroad_Transport
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Abolish_Likin_For_Tax # 废厘改税
+		icon = GFX_goal_QIE_coin
+		relative_position_id = FNG_Crossroad_Transport
+		x = 2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Crossroad_Transport
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Settle_Local_Bonds # 整理地方公债
+		icon = GFX_goal_HON_Debt_Money_Time
+		relative_position_id = FNG_Audit_Provincial_Finances
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Audit_Provincial_Finances
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Unify_Financial_Clearing # 统一金融清算
+		icon = GFX_goal_generic_banking_legislation
+		relative_position_id = FNG_Abolish_Likin_For_Tax
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Abolish_Likin_For_Tax
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Repair_National_Trunk_Lines # 修复全国干线
+		icon = GFX_goal_NIC_Pacific_Rail_Expansion
+		relative_position_id = FNG_Settle_Local_Bonds
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Settle_Local_Bonds
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Clean_Official_Merchant_Ties # 官商清明
+		icon = GFX_goal_generic_tackle_corruption
+		relative_position_id = FNG_Government_As_Machine
+		x = 0
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Government_As_Machine
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Settle_Military_Admin_Debts # 清偿军政欠款
+		icon = GFX_goal_ANQ_okura_bank_loans_2
+		relative_position_id = FNG_Unify_Financial_Clearing
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Unify_Financial_Clearing
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Dredge_Inland_Waterways # 疏导内河航运
+		icon = GFX_goal_FIU_Rebuild_Adriatic_Shipping_Lanes
+		relative_position_id = FNG_Repair_National_Trunk_Lines
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Repair_National_Trunk_Lines
+			focus = FNG_Clean_Official_Merchant_Ties
+			focus = FNG_Settle_Military_Admin_Debts
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Develop_Postal_Telegraph # 邮电事业发展
+		icon = GFX_goal_NFL_telegraph_lines
+		relative_position_id = FNG_Repair_National_Trunk_Lines
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Repair_National_Trunk_Lines
+			focus = FNG_Clean_Official_Merchant_Ties
+			focus = FNG_Settle_Military_Admin_Debts
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Restore_Grain_Circulation # 恢复粮食流通
+		icon = GFX_goal_VIN_miracle_rice
+		relative_position_id = FNG_Clean_Official_Merchant_Ties
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Repair_National_Trunk_Lines
+			focus = FNG_Clean_Official_Merchant_Ties
+			focus = FNG_Settle_Military_Admin_Debts
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Expand_Agricultural_Credit # 扩大农业信用
+		icon = GFX_CAL_farm_bankruptcy_act
+		relative_position_id = FNG_Settle_Military_Admin_Debts
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Repair_National_Trunk_Lines
+			focus = FNG_Clean_Official_Merchant_Ties
+			focus = FNG_Settle_Military_Admin_Debts
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Attract_Foreign_Investment # 招揽外商投资
+		icon = GFX_goal_TEX_wealth_conscript2
+		relative_position_id = FNG_Dredge_Inland_Waterways
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Dredge_Inland_Waterways
+		}
+		prerequisite = {
+			focus = FNG_Develop_Postal_Telegraph
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Industrial_Mining_Resumption_Plan # 工矿复产计划
+		icon = GFX_goal_UMN_mine_expansion
+		relative_position_id = FNG_Restore_Grain_Circulation
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Restore_Grain_Circulation
+		}
+		prerequisite = {
+			focus = FNG_Expand_Agricultural_Credit
+		}
+
+		completion_reward = {
+
+		}
+	}	
+	#杨宇霆统一后路线#
+	focus = {
+		id = FNG_Master_And_Vulgar_Hands # 妙手与俗手
+		icon = GFX_goal_checkmate
+		x = 32
+		y = 10
+		cost = 3
+
+		available = {
+			always = no
+		}		
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Reorganize_Army_And_Military # 整军经武
+		icon = GFX_goal_mass_concentration_of_army
+		relative_position_id = FNG_Master_And_Vulgar_Hands
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Master_And_Vulgar_Hands
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Nationalism_Of_Five_Races # 五族共和的国家主义
+		icon = GFX_goal_SRI_Promote_Class_Collaboration
+		relative_position_id = FNG_Master_And_Vulgar_Hands
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Master_And_Vulgar_Hands
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Shikan_Clique_General_Staff # 士官派的参谋本部
+		icon = GFX_goal_SZC_legacy_of_the_academy
+		relative_position_id = FNG_Reorganize_Army_And_Military
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Reorganize_Army_And_Military
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Industrial_Survey_Labor_Coordination # 实业调查与劳资协调
+		icon = GFX_goal_NEE_New_Labor_Movement
+		relative_position_id = FNG_Master_And_Vulgar_Hands
+		x = 0
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Reorganize_Army_And_Military
+		}
+		prerequisite = {
+			focus = FNG_Nationalism_Of_Five_Races
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Institutionalized_Grace # 制度化恩典
+		icon = GFX_DKB_Bureaucracy
+		relative_position_id = FNG_Nationalism_Of_Five_Races
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Nationalism_Of_Five_Races
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Establish_National_Defense_Council # 设置国防参议会
+		icon = GFX_goal_generic_controlled_board
+		relative_position_id = FNG_Industrial_Survey_Labor_Coordination
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Shikan_Clique_General_Staff
+		}
+		prerequisite = {
+			focus = FNG_Industrial_Survey_Labor_Coordination
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Recruit_Technocrats # 延揽技术官僚
+		icon = GFX_goal_FRA_technocratic_ministry
+		relative_position_id = FNG_Industrial_Survey_Labor_Coordination
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Industrial_Survey_Labor_Coordination
+		}
+		prerequisite = {
+			focus = FNG_Institutionalized_Grace
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Grassroots_To_National_Mobilization # 从基层到全国动员
+		icon = GFX_goal_generic_mobilize_masses
+		relative_position_id = FNG_Establish_National_Defense_Council
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Establish_National_Defense_Council
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Rising_Sun_And_Awakening_Tiger # 旭日与醒虎
+		icon = GFX_goal_SIC_ride_the_tiger
+		relative_position_id = FNG_Industrial_Survey_Labor_Coordination
+		x = 0
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Establish_National_Defense_Council
+		}
+		prerequisite = {
+			focus = FNG_Recruit_Technocrats
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Key_Industries_Control # 重点产业统制
+		icon = GFX_goal_QIE_gongxian_arsenal
+		relative_position_id = FNG_Recruit_Technocrats
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Recruit_Technocrats
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Improve_National_Physique # 改良国民体格
+		icon = GFX_goal_SKM_Hospital
+		relative_position_id = FNG_Grassroots_To_National_Mobilization
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Grassroots_To_National_Mobilization
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Expand_Colleges_Revitalize_Agriculture # 广兴专校，振兴农业
+		icon = GFX_BBR_rural_schools
+		relative_position_id = FNG_Grassroots_To_National_Mobilization
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Grassroots_To_National_Mobilization
+		}
+		prerequisite = {
+			focus = FNG_Rising_Sun_And_Awakening_Tiger
+		}		
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Armaments_Self_Sufficiency # 军备自给自足
+		icon = GFX_goal_GXC_Guangdong_Arsenal
+		relative_position_id = FNG_Key_Industries_Control
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Key_Industries_Control
+		}
+		prerequisite = {
+			focus = FNG_Rising_Sun_And_Awakening_Tiger
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Centralized_Railway_Management # 铁路集中管理
+		icon = GFX_goal_POL_Warszawa_Glowna_Railway_Station
+		relative_position_id = FNG_Key_Industries_Control
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Key_Industries_Control
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_National_Defense_State_Of_China # 中华之国防国家
+		icon = GFX_goal_conscription
+		relative_position_id = FNG_Rising_Sun_And_Awakening_Tiger
+		x = 0
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Improve_National_Physique
+		}
+		prerequisite = {
+			focus = FNG_Expand_Colleges_Revitalize_Agriculture
+		}
+		prerequisite = {
+			focus = FNG_Armaments_Self_Sufficiency
+		}
+		prerequisite = {
+			focus = FNG_Centralized_Railway_Management
+		}
+
+		completion_reward = {
+
+		}
+	}	
+
+	### 中华幕府-通用被傀儡路线 ###
+
+	focus = {
+		id = FNG_the_chinese_shogunate #中华幕府
+		icon = GFX_goal_Japanese_Glory
+		cost = 8
+
+		x = 42
+		y = 10
+
+		available = {
+			always = no
+		}
+
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_the_chinese_shogunate"
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}	
+	
+	focus = {
+		id = FNG_panasian_china
+		icon = GFX_goal_ANQ_panasian
+		cost = 8
+		prerequisite = { focus = FNG_the_chinese_shogunate }
+		x = -2
+		y = 1
+		relative_position_id = FNG_the_chinese_shogunate		
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus FNG_panasian_china"
+			custom_effect_tooltip = FNG_no_more_bickering_an_shiet_lah
+			set_country_flag = FNG_no_more_bickering_an_shiet_lah_flag
+			clr_country_flag = FNG_communications_clique_active
+			clr_country_flag = FNG_recovery_league_active
+			clr_country_flag = FNG_zhang_clique_active
+			hidden_effect = { country_event = fngsystem.1000 }
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}
+	focus = {
+		id = FNG_integrate_the_kwantung_army2
+		icon = GFX_TRM_Rising_Sun_Russia
+		cost = 5
+		prerequisite = { focus = FNG_panasian_china }
+		x = -1
+		y = 1
+		relative_position_id = FNG_panasian_china
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus FNG_integrate_the_kwantung_army2"
+			set_temp_variable = { CAPOP = 5 }
+			FNG_CAPOP = yes
+			swap_ideas = {
+				remove_idea = FNG_The_Kwantung_Army
+				add_idea = FNG_kwantung_army_integration
+			}
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}	
+	focus = {
+		id = FNG_treaty_of_eternal_friendship
+		icon = GFX_goal_japanese_investment
+		cost = 8
+
+		relative_position_id = FNG_panasian_china
+		x = -1
+		y = 2
+
+		prerequisite = {
+			focus = FNG_integrate_the_kwantung_army2
+		}
+
+		ai_will_do = { factor = 1000 }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_treaty_of_eternal_friendship"
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}
+	focus = {
+		id = FNG_exploit_mineral_wealth #驯服土地
+		icon = GFX_goal_MON_dev_chinese_industry
+		cost = 5
+		prerequisite = { focus = FNG_treaty_of_eternal_friendship }
+		x = 0
+		y = 3
+		relative_position_id = FNG_panasian_china
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus FNG_exploit_mineral_wealth"
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FNG
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_resource = {
+					type = steel
+					amount = 36
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FNG
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = aluminium
+					amount = 24
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FNG
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = tungsten
+					amount = 24
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FNG
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = chromium
+					amount = 24
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FNG
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = oil
+					amount = 24
+				}
+			}
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}	
+
+	focus = {
+		id = FNG_looking_toward_the_zaibatsu
+		icon = GFX_focus_jap_zaibatsu
+		cost = 3
+
+		relative_position_id = FNG_panasian_china
+		x = 2
+		y = 1
+
+		prerequisite = { focus = FNG_panasian_china }
+
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_looking_toward_the_zaibatsu"
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+	}	
+
+	focus = {
+		id = FNG_sino_japanese_currency_union
+		icon = GFX_goal_JAP_yen_2
+		cost = 5
+		prerequisite = { focus = FNG_looking_toward_the_zaibatsu }
+		x = 1
+		y = 1
+		relative_position_id = FNG_looking_toward_the_zaibatsu
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus FNG_sino_japanese_currency_union"
+			swap_ideas = {
+				remove_idea = FNG_Japanese_Economic_Union_3
+				add_idea = FNG_Japanese_Economic_Union_4
+			}
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+	}	
+
+	focus = {
+		id = FNG_Nichiman_jukogyo_no_hatten
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = { focus = FNG_looking_toward_the_zaibatsu }
+		x = -1
+		y = 1
+		relative_position_id = FNG_looking_toward_the_zaibatsu
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus FNG_Nichiman_jukogyo_no_hatten"
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+	}	
+
+	focus = {
+		id = FNG_the_corporate_state
+		icon = GFX_goal_China_Beiyang_coat_of_arms
+		cost = 8
+
+		relative_position_id = FNG_looking_toward_the_zaibatsu
+		x = 0
+		y = 2
+
+		prerequisite = { focus = FNG_Nichiman_jukogyo_no_hatten }
+		prerequisite = { focus = FNG_sino_japanese_currency_union }
+
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_the_corporate_state"
+			add_political_power = 100
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}
+
+	focus = {
+		id = FNG_concord_of_nationalities
+		icon = GFX_goal_ANQ_fengtian_loyalty
+		cost = 8
+
+		relative_position_id = FNG_the_chinese_shogunate
+		x = 2
+		y = 1
+
+		prerequisite = { focus = FNG_the_chinese_shogunate }
+
+		ai_will_do = {
+			factor = 80
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_concord_of_nationalities"
+			add_political_power = 50
+			add_stability = 0.05
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}
+
+	focus = {
+		id = FNG_rule_of_the_commercial_cabal
+		icon = GFX_goal_unknown
+		cost = 8
+
+		relative_position_id = FNG_concord_of_nationalities
+		x = 0
+		y = 1
+
+		prerequisite = { focus = FNG_concord_of_nationalities }
+
+		ai_will_do = { factor = 100 }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_rule_of_the_commercial_cabal"
+			add_political_power = 25
+			army_experience = 25
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+	}	
+
+	focus = {
+		id = FNG_Manshue_no_imin
+		icon = GFX_goal_unknown
+		cost = 8
+
+		relative_position_id = FNG_rule_of_the_commercial_cabal
+		x = 1
+		y = 1
+
+		prerequisite = { focus = FNG_rule_of_the_commercial_cabal }
+
+		ai_will_do = { factor = 100 }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_Manshue_no_imin"
+			add_political_power = 25
+			army_experience = 25
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+	}	
+	
+	focus = {
+		id = FNG_at_the_whims_of_the_puppeteer
+		icon = GFX_goal_JAP_samurai
+		cost = 8
+
+		relative_position_id = FNG_Manshue_no_imin
+		x = -1
+		y = 1
+
+		prerequisite = { focus = FNG_Manshue_no_imin }
+
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FNG_at_the_whims_of_the_puppeteer"
+			add_political_power = 100
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+	}	
+
+# ================= 张学良与国民党合作路线 =================
+
+	focus = {
+		id = FNG_Blue_Sky_White_Sun_Black_Water # 青天、白日、黑水
+		icon = GFX_anintelligenceagencywithastate
+		x = 10
+		y = 18
+		cost = 3
+		available = {
+			always = no
+		}		
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_North_South_Army_Reorganization # 南北军队整编
+		icon = GFX_goal_AUS_helmet_cross
+		relative_position_id = FNG_Blue_Sky_White_Sun_Black_Water
+		x = -2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Blue_Sky_White_Sun_Black_Water
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Tutelage_Or_Constitution # 训政还是宪政？
+		icon = GFX_goal_generic_red_university
+		relative_position_id = FNG_Blue_Sky_White_Sun_Black_Water
+		x = 0
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Blue_Sky_White_Sun_Black_Water
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Rebuild_National_Party_System # 重建全国党部系统
+		icon = GFX_focus_HKG_One_Party
+		relative_position_id = FNG_Blue_Sky_White_Sun_Black_Water
+		x = 2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Blue_Sky_White_Sun_Black_Water
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Equalize_Land_Rights_Livelihood # 平均地权，建设民生
+		icon = GFX_goal_SKM_Dire_Need_Land_Reforms
+		relative_position_id = FNG_Tutelage_Or_Constitution
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_North_South_Army_Reorganization
+		}
+		prerequisite = {
+			focus = FNG_Tutelage_Or_Constitution
+		}
+		prerequisite = {
+			focus = FNG_Rebuild_National_Party_System
+		}				
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Unified_Command_Central_Local_Balance # 政令统一，央地均衡
+		icon = GFX_goal_LKMT_A_New_China
+		relative_position_id = FNG_Tutelage_Or_Constitution
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_North_South_Army_Reorganization
+		}
+		prerequisite = {
+			focus = FNG_Tutelage_Or_Constitution
+		}
+		prerequisite = {
+			focus = FNG_Rebuild_National_Party_System
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 平民革命＆新民主主义路线 =================
+
+	focus = {
+		id = FNG_Commoner_Revolution_New_Democracy # 平民革命与新民主主义
+		icon = GFX_goal_generic_The_Peoples_Tutelage
+		relative_position_id = FNG_Equalize_Land_Rights_Livelihood
+		x = -2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Equalize_Land_Rights_Livelihood
+		}
+		prerequisite = {
+			focus = FNG_Unified_Command_Central_Local_Balance
+		}		
+
+		mutually_exclusive = {
+			focus = FNG_Develop_Three_Principles_Grand_Alliance
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Political_Consultative_Conference # 全国政治协商会议
+		icon = GFX_RUS_Workers_Self_Government
+		relative_position_id = FNG_Commoner_Revolution_New_Democracy
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Commoner_Revolution_New_Democracy
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Thorough_Land_Reform # 彻底的土地革命
+		icon = GFX_goal_SKM_Socialized_Land_Redistribution
+		relative_position_id = FNG_Commoner_Revolution_New_Democracy
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Commoner_Revolution_New_Democracy
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Restore_Public_Opinion_Space # 恢复公共舆论空间
+		icon = GFX_goal_NYC_Colorblind_Proletariat
+		relative_position_id = FNG_Political_Consultative_Conference
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Political_Consultative_Conference
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Arm_Workers_And_Peasants # 武装全国工农
+		icon = GFX_autarky
+		relative_position_id = FNG_Political_Consultative_Conference
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Political_Consultative_Conference
+		}
+		prerequisite = {
+			focus = FNG_Thorough_Land_Reform
+		}		
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Nationalized_Socialism # 国有化社会主义
+		icon = GFX_goal_CHI_economic_sphere
+		relative_position_id = FNG_Thorough_Land_Reform
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Thorough_Land_Reform
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Civil_Rights_Protection_League # 民权保障同盟
+		icon = GFX_goal_GUA_Peaceful_Revolution
+		relative_position_id = FNG_Restore_Public_Opinion_Space
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Restore_Public_Opinion_Space
+		}
+		prerequisite = {
+			focus = FNG_Arm_Workers_And_Peasants
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Carry_Anti_Imperialist_Struggle_Through # 将反帝斗争进行到底
+		icon = GFX_MON_bomber_focus
+		relative_position_id = FNG_Arm_Workers_And_Peasants
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Arm_Workers_And_Peasants
+		}
+		prerequisite = {
+			focus = FNG_Nationalized_Socialism
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Victory_Of_Commoners # 庶民的胜利
+		icon = GFX_goal_CHI_peoples_army
+		relative_position_id = FNG_Civil_Rights_Protection_League
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Civil_Rights_Protection_League
+		}
+		prerequisite = {
+			focus = FNG_Carry_Anti_Imperialist_Struggle_Through
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 三民主义大同盟路线 =================
+
+	focus = {
+		id = FNG_Develop_Three_Principles_Grand_Alliance # 发展三民主义大同盟
+		icon = GFX_goal_chi_three_principles
+		relative_position_id = FNG_Unified_Command_Central_Local_Balance
+		x = 2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Equalize_Land_Rights_Livelihood
+		}
+		prerequisite = {
+			focus = FNG_Unified_Command_Central_Local_Balance
+		}
+
+		mutually_exclusive = {
+			focus = FNG_Commoner_Revolution_New_Democracy
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Protect_National_Industry # 保护民族实业
+		icon = GFX_RUS_Foreign_Investments
+		relative_position_id = FNG_Develop_Three_Principles_Grand_Alliance
+		x = -2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Develop_Three_Principles_Grand_Alliance
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Not_Bound_By_Class # 不以阶级为界
+		icon = GFX_goal_CSA_class_fusion
+		relative_position_id = FNG_Develop_Three_Principles_Grand_Alliance
+		x = 0
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Develop_Three_Principles_Grand_Alliance
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Systematize_Premier_Legacy # 体系化总理遗教
+		icon = GFX_goal_CHI_sun_legacy
+		relative_position_id = FNG_Develop_Three_Principles_Grand_Alliance
+		x = 2
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Develop_Three_Principles_Grand_Alliance
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Connect_Society_By_Occupation # 以职业联系社会
+		icon = GFX_goal_MON_Reaffirm_Connections_With_LKMT
+		relative_position_id = FNG_Not_Bound_By_Class
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Not_Bound_By_Class
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Popularize_Party_Training # 普及党务训练
+		icon = GFX_goal_chi_youth_corps
+		relative_position_id = FNG_Not_Bound_By_Class
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Not_Bound_By_Class
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Tariff_Autonomy_Negotiations # 关税自主谈判
+		icon = GFX_goal_generic_world_diplomacy
+		relative_position_id = FNG_Protect_National_Industry
+		x = 0
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Protect_National_Industry
+		}
+		prerequisite = {
+			focus = FNG_Connect_Society_By_Occupation
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Mass_Movement_Restart # 民众运动的再出发
+		icon = GFX_goal_SKM_Revolutionary_Zeal
+		relative_position_id = FNG_Connect_Society_By_Occupation
+		x = 1
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Connect_Society_By_Occupation
+		}
+		prerequisite = {
+			focus = FNG_Popularize_Party_Training
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Spirit_Of_Thirteenth_Year_Reorganization # 十三年改组精神
+		icon = GFX_goal_KMT_Deepen_the_Party_State
+		relative_position_id = FNG_Systematize_Premier_Legacy
+		x = 0
+		y = 2
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Popularize_Party_Training
+		}
+		prerequisite = {
+			focus = FNG_Systematize_Premier_Legacy
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Between_Party_And_State # 党国之间
+		icon = GFX_goal_chi_the_party_state
+		relative_position_id = FNG_Mass_Movement_Restart
+		x = 0
+		y = 1
+		cost = 3
+
+		prerequisite = {
+			focus = FNG_Tariff_Autonomy_Negotiations
+		}
+		prerequisite = {
+			focus = FNG_Mass_Movement_Restart
+		}
+		prerequisite = {
+			focus = FNG_Spirit_Of_Thirteenth_Year_Reorganization
+		}
+
+		completion_reward = {
+
+		}
+	}	
+
+# ================= 公共前置阶段 =================
+
+	focus = {
+		id = FNG_Salute_To_Young_Marshal # 向少帅致敬
+		icon = GFX_goal_FNG_xiang_shao_shuai_zhi_jing
+		x = 25
+		y = 25
+		cost = 5
+		available = {
+			always = no
+		}
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_New_Conscription_New_Regulations # 新兵役、新规章
+		icon = GFX_goal_FNG_xin_bi_yi
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Salute_To_Young_Marshal
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Reorganize_Central_Bank # 重组央行
+		icon = GFX_goal_FNG_chong_zu_yang_hang
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Salute_To_Young_Marshal
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Restore_Provincial_Assemblies # 恢复省议会运作
+		icon = GFX_goal_FNG_hui_fu_sheng_yi_hui_yun_zuo
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = -2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_New_Conscription_New_Regulations
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Reorganize_Party_Organizations # 重组政党组织
+		icon = GFX_goal_FNG_guo_jia_zheng_zhi_ji_qi
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_New_Conscription_New_Regulations
+		}
+		prerequisite = {
+			focus = FNG_Reorganize_Central_Bank
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Establish_National_Budget_Bureau # 设置国家预算局
+		icon = GFX_goal_FNG_she_li_guo_jia_yu_suan_ju
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = 2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Reorganize_Central_Bank
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Ease_Publication_Controls # 放松出版管制
+		icon = GFX_goal_FNG_chu_ban_zi_you
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = -1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Restore_Provincial_Assemblies
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Subsidize_Agriculture_And_Public_Works # 补贴农业与公共工程
+		icon = GFX_goal_FNG_tong_chou_gong_gong_gong_cheng
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = 1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Establish_National_Budget_Bureau
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_First_Party_Under_New_Congress # 新国会下第一党？
+		icon = GFX_goal_FNG_xin_guo_hui
+		relative_position_id = FNG_Salute_To_Young_Marshal
+		x = 0
+		y = 4
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Ease_Publication_Controls
+		}
+		prerequisite = {
+			focus = FNG_Reorganize_Party_Organizations
+		}
+		prerequisite = {
+			focus = FNG_Subsidize_Agriculture_And_Public_Works
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 民主联合内阁 =================
+
+	focus = {
+		id = FNG_Democratic_Coalition_Cabinet # 民主联合内阁
+		icon = GFX_goal_generic_improve_relations
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = -13
+		y = 1
+		cost = 5
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FNG_First_Party_Under_New_Congress
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_National_Industry_Revitalization # 民族产业振兴
+		icon = GFX_goal_FNG_min_zhu_chan_ue
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Democratic_Coalition_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Mass_Education # 普罗大众教育
+		icon = GFX_goal_FNG_pu_ji_da_zong_jiao_yu
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Democratic_Coalition_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Modern_Agricultural_Development # 现代农业开发
+		icon = GFX_goal_FNG_kai_fa_nong_ye
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = -2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_National_Industry_Revitalization
+		}
+		prerequisite = {
+			focus = FNG_Mass_Education
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Implement_Racial_Equality # 落实各族平等
+		icon = GFX_goal_FNG_gu_li_ping_deng
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_National_Industry_Revitalization
+		}
+		prerequisite = {
+			focus = FNG_Mass_Education
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Comprehensive_Judicial_Reform # 全面司法改革
+		icon = GFX_goal_FNG_quan_mian_si_fa
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = 2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_National_Industry_Revitalization
+		}
+		prerequisite = {
+			focus = FNG_Mass_Education
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Promote_Charity_Work # 弘扬慈善事业
+		icon = GFX_goal_FNG_da_ji_min_chui
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = -1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Modern_Agricultural_Development
+		}
+		prerequisite = {
+			focus = FNG_Implement_Racial_Equality
+		}
+		prerequisite = {
+			focus = FNG_Comprehensive_Judicial_Reform
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Enact_Bill_Of_Rights # 颁布民权法案
+		icon = GFX_goal_FNG_xuan_yang_xian_feng_nv_xing
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = 1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Modern_Agricultural_Development
+		}
+		prerequisite = {
+			focus = FNG_Implement_Racial_Equality
+		}
+		prerequisite = {
+			focus = FNG_Comprehensive_Judicial_Reform
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Governance_Has_Constants_Benefit_People_First # 治国有常，利民为本
+		icon = GFX_goal_FNG_fa_yang_zhang_lan
+		relative_position_id = FNG_Democratic_Coalition_Cabinet
+		x = 0
+		y = 4
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Promote_Charity_Work
+		}
+		prerequisite = {
+			focus = FNG_Enact_Bill_Of_Rights
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 致公党内阁 =================
+
+	focus = {
+		id = FNG_Zhigong_Party_Cabinet # 致公党内阁
+		icon = GFX_goal_QIE_liang_dang_he_bing
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = -7
+		y = 1
+		cost = 5
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FNG_First_Party_Under_New_Congress
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Social_Relief_Work # 社会救济工作
+		icon = GFX_goal_QIE_chang_xin_shen_hui_jiu_ji
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Zhigong_Party_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Overseas_Chinese_Liaison # 海外华侨联络
+		icon = GFX_goal_GXC_a_multi_partisan_democracy
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Zhigong_Party_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Launch_Literacy_Campaign # 开展扫盲运动
+		icon = GFX_goal_GXC_absolute_freedom_in_education
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = -2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Social_Relief_Work
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_North_South_Share_One_Path # 南北共一途
+		icon = GFX_goal_GXC_pursuing_a_federal_democracy
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Social_Relief_Work
+		}
+		prerequisite = {
+			focus = FNG_Overseas_Chinese_Liaison
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Civil_Militia_And_Peasant_Associations # 民团与农会
+		icon = GFX_goal_generic_allies_build_infantry
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = 2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Overseas_Chinese_Liaison
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Found_Local_Universities # 筹建地方大学
+		icon = GFX_goal_generic_scientific_exchange
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = -1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Launch_Literacy_Campaign
+		}
+		prerequisite = {
+			focus = FNG_North_South_Share_One_Path
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Morality_Supports_Democracy # 道德支撑民主
+		icon = GFX_goal_QIE_democracy_sustained_by_morality
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = 1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_North_South_Share_One_Path
+		}
+		prerequisite = {
+			focus = FNG_Civil_Militia_And_Peasant_Associations
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Pull_One_Outline_All_Meshes_Open # 壹引其纲，万目皆张
+		icon = GFX_goal_generic_national_unity
+		relative_position_id = FNG_Zhigong_Party_Cabinet
+		x = 0
+		y = 4
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Found_Local_Universities
+		}
+		prerequisite = {
+			focus = FNG_Morality_Supports_Democracy
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 新政学系内阁 =================
+
+	focus = {
+		id = FNG_New_Political_Science_Cabinet # 新政学系内阁
+		icon = GFX_goal_generic_intelligence_exchange
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = -2
+		y = 1
+		cost = 5
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FNG_First_Party_Under_New_Congress
+		}
+
+		mutually_exclusive = {
+			focus = FNG_Feng_Yong_Transcendent_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Agreements_With_Compradors # 与买办们的协议
+		icon = GFX_goal_FNG_zu_jian_qi_ye
+		relative_position_id = FNG_New_Political_Science_Cabinet
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_New_Political_Science_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Administrative_State # 行政的国家
+		icon = GFX_goal_FNG_shi_yong_zhu_yi_zhi_shang
+		relative_position_id = FNG_New_Political_Science_Cabinet
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_New_Political_Science_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Rationalize_State_Capitalism # 合理化国家资本主义
+		icon = GFX_goal_FNG_shi_xing_bi_li
+		relative_position_id = FNG_New_Political_Science_Cabinet
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Agreements_With_Compradors
+		}
+		prerequisite = {
+			focus = FNG_Administrative_State
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_New_Corporatism # 新型法团主义
+		icon = GFX_goal_FNG_xin_gong_ye_qu
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = 0
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Administrative_State
+			focus = FNG_Promote_Vocational_Education
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Rule_Of_Native_Experts_And_Gentlemen # 本国专家绅士之治
+		icon = GFX_goal_FNG_zu_zi_zhi_nang
+		relative_position_id = FNG_Rationalize_State_Capitalism
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Rationalize_State_Capitalism
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Build_Organic_State # 建设有机国家
+		icon = GFX_goal_FNG_jian_she_you_ji
+		relative_position_id = FNG_New_Corporatism
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_New_Corporatism
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Qingyun_Lan_Xi_Man_Man_Xi # 卿云烂兮，紅缦缦兮
+		icon = GFX_goal_FNG_zhong_yu_da_yuan_shuai
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = 0
+		y = 5
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Rule_Of_Native_Experts_And_Gentlemen
+			focus = FNG_National_Security_Guarantee
+		}
+		prerequisite = {
+			focus = FNG_Build_Organic_State
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 冯庸的超然内阁 =================
+
+	focus = {
+		id = FNG_Feng_Yong_Transcendent_Cabinet # 冯庸的超然内阁
+		icon = GFX_goal_generic_neutrality_focus
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = 2
+		y = 1
+		cost = 5
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FNG_First_Party_Under_New_Congress
+		}
+
+		mutually_exclusive = {
+			focus = FNG_New_Political_Science_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Promote_Vocational_Education # 推广职业教育
+		icon = GFX_goal_FNG_tui_giamh_xi
+		relative_position_id = FNG_Feng_Yong_Transcendent_Cabinet
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Feng_Yong_Transcendent_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Grant_Foreign_Concessions # 给予外资特许
+		icon = GFX_goal_FNG_ji_yu_wai_zi
+		relative_position_id = FNG_Feng_Yong_Transcendent_Cabinet
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Feng_Yong_Transcendent_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Sound_Industrial_System # 健全工业体系
+		icon = GFX_goal_FNG_jian_quan_gong_ye
+		relative_position_id = FNG_Feng_Yong_Transcendent_Cabinet
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Promote_Vocational_Education
+		}
+		prerequisite = {
+			focus = FNG_Grant_Foreign_Concessions
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_National_Security_Guarantee # 国家安全保障
+		icon = GFX_goal_FNG_hong_yang_fa_zhi
+		relative_position_id = FNG_Sound_Industrial_System
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Sound_Industrial_System
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 青年党内阁 =================
+
+	focus = {
+		id = FNG_Youth_Party_Cabinet # 青年党内阁
+		icon = GFX_goal_QIE_xin_shi_nu_hou
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = 7
+		y = 1
+		cost = 5
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FNG_First_Party_Under_New_Congress
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Nationalism_Save_Nation_Survive # 国家主义，救亡图存
+		icon = GFX_goal_QIE_xian_zheng_min_zhu_ge_ren
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Youth_Party_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Ethics_Remaking_Virtue_Renewal # 伦理重塑，德风焕新
+		icon = GFX_goal_QIE_lun_Li_xin_dao_de
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Youth_Party_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Proposal_To_Establish_Youth_Corps # 设立青年团的提议
+		icon = GFX_goal_QIE_zai_tui_jin_qing_nian
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = -2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Nationalism_Save_Nation_Survive
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Patriotic_Liberalism # 爱国自由主义
+		icon = GFX_goal_QIE_xin_gong_ming_dian_fan
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Nationalism_Save_Nation_Survive
+		}
+		prerequisite = {
+			focus = FNG_Ethics_Remaking_Virtue_Renewal
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Promote_Rule_Of_Law_Society # 弘扬法治社会
+		icon =  GFX_goal_QIE_jue_bu_tuo_xue_de_lian_shen
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = 2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Ethics_Remaking_Virtue_Renewal
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Healthy_Constitutional_State # 健康的宪政之国
+		icon = GFX_goal_QIE_bu_pao_qi_quan_min_zheng_zhi
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = -1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Proposal_To_Establish_Youth_Corps
+		}
+		prerequisite = {
+			focus = FNG_Patriotic_Liberalism
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Controlled_Labor_Unions # 受控制的工会组织
+		icon = GFX_goal_QIE_this_is_our_worker_union
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = 1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Patriotic_Liberalism
+		}
+		prerequisite = {
+			focus = FNG_Promote_Rule_Of_Law_Society
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Sun_Moon_Bright_Dawn_After_Dawn # 日月光华，旦复旦兮
+		icon = GFX_goal_QIE_guo_hun_guo_guang
+		relative_position_id = FNG_Youth_Party_Cabinet
+		x = 0
+		y = 4
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Healthy_Constitutional_State
+		}
+		prerequisite = {
+			focus = FNG_Controlled_Labor_Unions
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	# ================= 民社党内阁 =================
+
+	focus = {
+		id = FNG_Social_Democratic_Party_Cabinet # 民社党内阁
+		icon = GFX_goal_QIE_min_she_dang
+		relative_position_id = FNG_First_Party_Under_New_Congress
+		x = 13
+		y = 1
+		cost = 5
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FNG_First_Party_Under_New_Congress
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Government_Society_And_Individual # 政府、社会与个人
+		icon = GFX_goal_QIE_zhong_hua_bi_jiang_fu_xing
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Social_Democratic_Party_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Enlightenment_Democracy_And_Neo_Confucianism # 启蒙、民主与新儒学
+		icon = GFX_goal_FNG_zhang_jun_mai_si_xiang
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Social_Democratic_Party_Cabinet
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_State_Socialist_Economy # 国家社会主义经济
+		icon = GFX_goal_FNG_gup_you_hua_guan_jian
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = -2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Government_Society_And_Individual
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_German_French_Synthesis # 德法合一
+		icon = GFX_goal_QIE_kan_ding_xian_fa
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Government_Society_And_Individual
+		}
+		prerequisite = {
+			focus = FNG_Enlightenment_Democracy_And_Neo_Confucianism
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_National_Culture_Academy # 民族文化书院
+		icon = GFX_goal_QIE_xiang_chun_dian_qi_hua
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = 2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Enlightenment_Democracy_And_Neo_Confucianism
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_Science_And_Modernization # 科学与现代化
+		icon = GFX_goal_QIE_zhong_jiao_kuan_rong
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = -1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_State_Socialist_Economy
+		}
+		prerequisite = {
+			focus = FNG_German_French_Synthesis
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_National_Unanimity_Democracy # 举国一致的民主
+		icon = GFX_goal_QIE_national_and_democracy
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = 1
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_German_French_Synthesis
+		}
+		prerequisite = {
+			focus = FNG_National_Culture_Academy
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = FNG_People_Are_Root_Of_State # 民惟邦本，本固邦宁
+		icon = GFX_goal_FNG_xiang_chun_jian_she
+		relative_position_id = FNG_Social_Democratic_Party_Cabinet
+		x = 0
+		y = 4
+		cost = 5
+
+		prerequisite = {
+			focus = FNG_Science_And_Modernization
+		}
+		prerequisite = {
+			focus = FNG_National_Unanimity_Democracy
+		}
+
+		completion_reward = {
+
+		}
+	}
+
 }
