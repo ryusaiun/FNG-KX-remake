@@ -7541,7 +7541,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Salute_To_Young_Marshal # 向少帅致敬
-		icon = GFX_goal_FNG_xiang_shao_shuai_zhi_jing
+		icon = GFX_goal_FNG_Salute_To_Young_Marshal
 		x = 25
 		y = 25
 		cost = 5
@@ -7555,7 +7555,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_New_Conscription_New_Regulations # 新兵役、新规章
-		icon = GFX_goal_FNG_xin_bi_yi
+		icon = GFX_goal_FNG_New_Conscription_New_Regulations
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = -1
 		y = 1
@@ -7572,7 +7572,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Reorganize_Central_Bank # 重组央行
-		icon = GFX_goal_FNG_chong_zu_yang_hang
+		icon = GFX_goal_FNG_Reorganize_Central_Bank
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = 1
 		y = 1
@@ -7589,7 +7589,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Restore_Provincial_Assemblies # 恢复省议会运作
-		icon = GFX_goal_FNG_hui_fu_sheng_yi_hui_yun_zuo
+		icon = GFX_goal_FNG_Restore_Provincial_Assemblies
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = -2
 		y = 2
@@ -7606,7 +7606,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Reorganize_Party_Organizations # 重组政党组织
-		icon = GFX_goal_FNG_guo_jia_zheng_zhi_ji_qi
+		icon = GFX_goal_FNG_Reorganize_Party_Organizations
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = 0
 		y = 2
@@ -7626,7 +7626,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Establish_National_Budget_Bureau # 设置国家预算局
-		icon = GFX_goal_FNG_she_li_guo_jia_yu_suan_ju
+		icon = GFX_goal_FNG_Establish_National_Budget_Bureau
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = 2
 		y = 2
@@ -7643,7 +7643,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Ease_Publication_Controls # 放松出版管制
-		icon = GFX_goal_FNG_chu_ban_zi_you
+		icon = GFX_goal_FNG_Ease_Publication_Controls
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = -1
 		y = 3
@@ -7660,7 +7660,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Subsidize_Agriculture_And_Public_Works # 补贴农业与公共工程
-		icon = GFX_goal_FNG_tong_chou_gong_gong_gong_cheng
+		icon = GFX_goal_FNG_Subsidize_Agriculture_And_Public_Works
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = 1
 		y = 3
@@ -7677,7 +7677,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_First_Party_Under_New_Congress # 新国会下第一党？
-		icon = GFX_goal_FNG_xin_guo_hui
+		icon = GFX_goal_FNG_First_Party_Under_New_Congress
 		relative_position_id = FNG_Salute_To_Young_Marshal
 		x = 0
 		y = 4
@@ -7702,7 +7702,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Democratic_Coalition_Cabinet # 民主联合内阁
-		icon = GFX_goal_generic_improve_relations
+		icon = GFX_goal_FNG_Democratic_Coalition_Cabinet
 		relative_position_id = FNG_First_Party_Under_New_Congress
 		x = -13
 		y = 1
@@ -7721,7 +7721,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_National_Industry_Revitalization # 民族产业振兴
-		icon = GFX_goal_FNG_min_zhu_chan_ue
+		icon = GFX_goal_FNG_National_Industry_Revitalization
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = -1
 		y = 1
@@ -7738,7 +7738,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Mass_Education # 普罗大众教育
-		icon = GFX_goal_FNG_pu_ji_da_zong_jiao_yu
+		icon = GFX_goal_FNG_Mass_Education
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = 1
 		y = 1
@@ -7755,7 +7755,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Modern_Agricultural_Development # 现代农业开发
-		icon = GFX_goal_FNG_kai_fa_nong_ye
+		icon = GFX_goal_FNG_Modern_Agricultural_Development
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = -2
 		y = 2
@@ -7775,7 +7775,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Implement_Racial_Equality # 落实各族平等
-		icon = GFX_goal_FNG_gu_li_ping_deng
+		icon = GFX_goal_FNG_Implement_Racial_Equality
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = 0
 		y = 2
@@ -7795,7 +7795,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Comprehensive_Judicial_Reform # 全面司法改革
-		icon = GFX_goal_FNG_quan_mian_si_fa
+		icon = GFX_goal_FNG_Comprehensive_Judicial_Reform
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = 2
 		y = 2
@@ -7815,7 +7815,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Promote_Charity_Work # 弘扬慈善事业
-		icon = GFX_goal_FNG_da_ji_min_chui
+		icon = GFX_goal_FNG_Promote_Charity_Work
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = -1
 		y = 3
@@ -7838,7 +7838,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Enact_Bill_Of_Rights # 颁布民权法案
-		icon = GFX_goal_FNG_xuan_yang_xian_feng_nv_xing
+		icon = GFX_goal_FNG_Enact_Bill_Of_Rights
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = 1
 		y = 3
@@ -7861,7 +7861,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Governance_Has_Constants_Benefit_People_First # 治国有常，利民为本
-		icon = GFX_goal_FNG_fa_yang_zhang_lan
+		icon = GFX_goal_FNG_Governance_Has_Constants_Benefit_People_First
 		relative_position_id = FNG_Democratic_Coalition_Cabinet
 		x = 0
 		y = 4
@@ -7919,7 +7919,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Overseas_Chinese_Liaison # 海外华侨联络
-		icon = GFX_goal_GXC_a_multi_partisan_democracy
+		icon = GFX_goal_FNG_Overseas_Chinese_Liaison
 		relative_position_id = FNG_Zhigong_Party_Cabinet
 		x = 1
 		y = 1
@@ -7936,7 +7936,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Launch_Literacy_Campaign # 开展扫盲运动
-		icon = GFX_goal_GXC_absolute_freedom_in_education
+		icon = GFX_goal_FNG_Launch_Literacy_Campaign
 		relative_position_id = FNG_Zhigong_Party_Cabinet
 		x = -2
 		y = 2
@@ -7953,7 +7953,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_North_South_Share_One_Path # 南北共一途
-		icon = GFX_goal_GXC_pursuing_a_federal_democracy
+		icon = GFX_goal_FNG_North_South_Share_One_Path
 		relative_position_id = FNG_Zhigong_Party_Cabinet
 		x = 0
 		y = 2
@@ -7973,7 +7973,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Civil_Militia_And_Peasant_Associations # 民团与农会
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_goal_FNG_Civil_Militia_And_Peasant_Associations
 		relative_position_id = FNG_Zhigong_Party_Cabinet
 		x = 2
 		y = 2
@@ -7990,7 +7990,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Found_Local_Universities # 筹建地方大学
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_goal_FNG_Found_Local_Universities
 		relative_position_id = FNG_Zhigong_Party_Cabinet
 		x = -1
 		y = 3
@@ -8030,7 +8030,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Pull_One_Outline_All_Meshes_Open # 壹引其纲，万目皆张
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_goal_FNG_Pull_One_Outline_All_Meshes_Open
 		relative_position_id = FNG_Zhigong_Party_Cabinet
 		x = 0
 		y = 4
@@ -8052,7 +8052,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_New_Political_Science_Cabinet # 新政学系内阁
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_goal_FNG_New_Political_Science_Cabinet
 		relative_position_id = FNG_First_Party_Under_New_Congress
 		x = -2
 		y = 1
@@ -8075,7 +8075,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Agreements_With_Compradors # 与买办们的协议
-		icon = GFX_goal_FNG_zu_jian_qi_ye
+		icon = GFX_goal_FNG_Agreements_With_Compradors
 		relative_position_id = FNG_New_Political_Science_Cabinet
 		x = -1
 		y = 1
@@ -8092,7 +8092,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Administrative_State # 行政的国家
-		icon = GFX_goal_FNG_shi_yong_zhu_yi_zhi_shang
+		icon = GFX_goal_FNG_Administrative_State
 		relative_position_id = FNG_New_Political_Science_Cabinet
 		x = 1
 		y = 1
@@ -8109,7 +8109,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Rationalize_State_Capitalism # 合理化国家资本主义
-		icon = GFX_goal_FNG_shi_xing_bi_li
+		icon = GFX_goal_FNG_Rationalize_State_Capitalism
 		relative_position_id = FNG_New_Political_Science_Cabinet
 		x = 0
 		y = 2
@@ -8129,7 +8129,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_New_Corporatism # 新型法团主义
-		icon = GFX_goal_FNG_xin_gong_ye_qu
+		icon = GFX_goal_FNG_New_Corporatism
 		relative_position_id = FNG_First_Party_Under_New_Congress
 		x = 0
 		y = 3
@@ -8147,7 +8147,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Rule_Of_Native_Experts_And_Gentlemen # 本国专家绅士之治
-		icon = GFX_goal_FNG_zu_zi_zhi_nang
+		icon = GFX_goal_FNG_Rule_Of_Native_Experts_And_Gentlemen
 		relative_position_id = FNG_Rationalize_State_Capitalism
 		x = 0
 		y = 1
@@ -8164,7 +8164,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Build_Organic_State # 建设有机国家
-		icon = GFX_goal_FNG_jian_she_you_ji
+		icon = GFX_goal_FNG_Build_Organic_State
 		relative_position_id = FNG_New_Corporatism
 		x = 0
 		y = 1
@@ -8181,7 +8181,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Qingyun_Lan_Xi_Man_Man_Xi # 卿云烂兮，紅缦缦兮
-		icon = GFX_goal_FNG_zhong_yu_da_yuan_shuai
+		icon = GFX_goal_FNG_Qingyun_Lan_Xi_Man_Man_Xi
 		relative_position_id = FNG_First_Party_Under_New_Congress
 		x = 0
 		y = 5
@@ -8204,7 +8204,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Feng_Yong_Transcendent_Cabinet # 冯庸的超然内阁
-		icon = GFX_goal_generic_neutrality_focus
+		icon = GFX_goal_FNG_Feng_Yong_Transcendent_Cabinet
 		relative_position_id = FNG_First_Party_Under_New_Congress
 		x = 2
 		y = 1
@@ -8227,7 +8227,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Promote_Vocational_Education # 推广职业教育
-		icon = GFX_goal_FNG_tui_giamh_xi
+		icon = GFX_goal_FNG_Promote_Vocational_Education
 		relative_position_id = FNG_Feng_Yong_Transcendent_Cabinet
 		x = -1
 		y = 1
@@ -8244,7 +8244,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Grant_Foreign_Concessions # 给予外资特许
-		icon = GFX_goal_FNG_ji_yu_wai_zi
+		icon = GFX_goal_FNG_Grant_Foreign_Concessions
 		relative_position_id = FNG_Feng_Yong_Transcendent_Cabinet
 		x = 1
 		y = 1
@@ -8261,7 +8261,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Sound_Industrial_System # 健全工业体系
-		icon = GFX_goal_FNG_jian_quan_gong_ye
+		icon = GFX_goal_FNG_Sound_Industrial_System
 		relative_position_id = FNG_Feng_Yong_Transcendent_Cabinet
 		x = 0
 		y = 2
@@ -8281,7 +8281,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_National_Security_Guarantee # 国家安全保障
-		icon = GFX_goal_FNG_hong_yang_fa_zhi
+		icon = GFX_goal_FNG_National_Security_Guarantee
 		relative_position_id = FNG_Sound_Industrial_System
 		x = 0
 		y = 1
@@ -8505,7 +8505,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_Enlightenment_Democracy_And_Neo_Confucianism # 启蒙、民主与新儒学
-		icon = GFX_goal_FNG_zhang_jun_mai_si_xiang
+		icon = GFX_goal_FNG_Enlightenment_Democracy_And_Neo_Confucianism
 		relative_position_id = FNG_Social_Democratic_Party_Cabinet
 		x = 1
 		y = 1
@@ -8522,7 +8522,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_State_Socialist_Economy # 国家社会主义经济
-		icon = GFX_goal_FNG_gup_you_hua_guan_jian
+		icon = GFX_goal_FNG_State_Socialist_Economy
 		relative_position_id = FNG_Social_Democratic_Party_Cabinet
 		x = -2
 		y = 2
@@ -8616,7 +8616,7 @@ focus_tree = {
 
 	focus = {
 		id = FNG_People_Are_Root_Of_State # 民惟邦本，本固邦宁
-		icon = GFX_goal_FNG_xiang_chun_jian_she
+		icon = GFX_goal_FNG_People_Are_Root_Of_State
 		relative_position_id = FNG_Social_Democratic_Party_Cabinet
 		x = 0
 		y = 4

@@ -1,0 +1,1402 @@
+SpriteTypes = {	
+spriteType = {
+		name = "GFX_goal_FNG_Salute_To_Young_Marshal"
+		texturefile = "gfx/interface/goals/FNG/FNG_Salute_To_Young_Marshal.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Salute_To_Young_Marshal_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Salute_To_Young_Marshal.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Salute_To_Young_Marshal.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Salute_To_Young_Marshal.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_New_Conscription_New_Regulations"
+		texturefile = "gfx/interface/goals/FNG/FNG_New_Conscription_New_Regulations.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_New_Conscription_New_Regulations_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_New_Conscription_New_Regulations.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_New_Conscription_New_Regulations.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_New_Conscription_New_Regulations.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Reorganize_Central_Bank"
+		texturefile = "gfx/interface/goals/FNG/FNG_Reorganize_Central_Bank.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Reorganize_Central_Bank_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Reorganize_Central_Bank.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Reorganize_Central_Bank.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Reorganize_Central_Bank.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Restore_Provincial_Assemblies"
+		texturefile = "gfx/interface/goals/FNG/FNG_Restore_Provincial_Assemblies.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Restore_Provincial_Assemblies_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Restore_Provincial_Assemblies.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Restore_Provincial_Assemblies.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Restore_Provincial_Assemblies.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Reorganize_Party_Organizations"
+		texturefile = "gfx/interface/goals/FNG/FNG_Reorganize_Party_Organizations.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Reorganize_Party_Organizations_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Reorganize_Party_Organizations.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Reorganize_Party_Organizations.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Reorganize_Party_Organizations.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Establish_National_Budget_Bureau"
+		texturefile = "gfx/interface/goals/FNG/FNG_Establish_National_Budget_Bureau.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Establish_National_Budget_Bureau_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Establish_National_Budget_Bureau.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Establish_National_Budget_Bureau.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Establish_National_Budget_Bureau.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Ease_Publication_Controls"
+		texturefile = "gfx/interface/goals/FNG/FNG_Ease_Publication_Controls.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Ease_Publication_Controls_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Ease_Publication_Controls.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Ease_Publication_Controls.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Ease_Publication_Controls.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Subsidize_Agriculture_And_Public_Works"
+		texturefile = "gfx/interface/goals/FNG/FNG_Subsidize_Agriculture_And_Public_Works.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Subsidize_Agriculture_And_Public_Works_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Subsidize_Agriculture_And_Public_Works.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Subsidize_Agriculture_And_Public_Works.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Subsidize_Agriculture_And_Public_Works.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_First_Party_Under_New_Congress"
+		texturefile = "gfx/interface/goals/FNG/FNG_First_Party_Under_New_Congress.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_First_Party_Under_New_Congress_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_First_Party_Under_New_Congress.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_First_Party_Under_New_Congress.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_First_Party_Under_New_Congress.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Democratic_Coalition_Cabinet"
+		texturefile = "gfx/interface/goals/FNG/FNG_Democratic_Coalition_Cabinet.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Democratic_Coalition_Cabinet_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Democratic_Coalition_Cabinet.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Democratic_Coalition_Cabinet.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Democratic_Coalition_Cabinet.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_National_Industry_Revitalization"
+		texturefile = "gfx/interface/goals/FNG/FNG_National_Industry_Revitalization.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_National_Industry_Revitalization_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_National_Industry_Revitalization.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_National_Industry_Revitalization.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_National_Industry_Revitalization.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Mass_Education"
+		texturefile = "gfx/interface/goals/FNG/FNG_Mass_Education.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Mass_Education_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Mass_Education.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Mass_Education.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Mass_Education.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Modern_Agricultural_Development"
+		texturefile = "gfx/interface/goals/FNG/FNG_Modern_Agricultural_Development.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Modern_Agricultural_Development_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Modern_Agricultural_Development.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Modern_Agricultural_Development.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Modern_Agricultural_Development.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Implement_Racial_Equality"
+		texturefile = "gfx/interface/goals/FNG/FNG_Implement_Racial_Equality.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Implement_Racial_Equality_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Implement_Racial_Equality.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Implement_Racial_Equality.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Implement_Racial_Equality.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Comprehensive_Judicial_Reform"
+		texturefile = "gfx/interface/goals/FNG/FNG_Comprehensive_Judicial_Reform.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Comprehensive_Judicial_Reform_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Comprehensive_Judicial_Reform.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Comprehensive_Judicial_Reform.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Comprehensive_Judicial_Reform.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Promote_Charity_Work"
+		texturefile = "gfx/interface/goals/FNG/FNG_Promote_Charity_Work.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Promote_Charity_Work_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Promote_Charity_Work.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Promote_Charity_Work.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Promote_Charity_Work.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Enact_Bill_Of_Rights"
+		texturefile = "gfx/interface/goals/FNG/FNG_Enact_Bill_Of_Rights.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Enact_Bill_Of_Rights_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Enact_Bill_Of_Rights.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Enact_Bill_Of_Rights.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Enact_Bill_Of_Rights.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Governance_Has_Constants_Benefit_People_First"
+		texturefile = "gfx/interface/goals/FNG/FNG_Governance_Has_Constants_Benefit_People_First.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Governance_Has_Constants_Benefit_People_First_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Governance_Has_Constants_Benefit_People_First.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Governance_Has_Constants_Benefit_People_First.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Governance_Has_Constants_Benefit_People_First.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Overseas_Chinese_Liaison"
+		texturefile = "gfx/interface/goals/FNG/FNG_Overseas_Chinese_Liaison.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Overseas_Chinese_Liaison_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Overseas_Chinese_Liaison.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Overseas_Chinese_Liaison.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Overseas_Chinese_Liaison.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Civil_Militia_And_Peasant_Associations"
+		texturefile = "gfx/interface/goals/FNG/FNG_Civil_Militia_And_Peasant_Associations.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Civil_Militia_And_Peasant_Associations_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Civil_Militia_And_Peasant_Associations.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Civil_Militia_And_Peasant_Associations.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Civil_Militia_And_Peasant_Associations.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Found_Local_Universities"
+		texturefile = "gfx/interface/goals/FNG/FNG_Found_Local_Universities.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Found_Local_Universities_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Found_Local_Universities.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Found_Local_Universities.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Found_Local_Universities.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_New_Political_Science_Cabinet"
+		texturefile = "gfx/interface/goals/FNG/FNG_New_Political_Science_Cabinet.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_New_Political_Science_Cabinet_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_New_Political_Science_Cabinet.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_New_Political_Science_Cabinet.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_New_Political_Science_Cabinet.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Agreements_With_Compradors"
+		texturefile = "gfx/interface/goals/FNG/FNG_Agreements_With_Compradors.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Agreements_With_Compradors_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Agreements_With_Compradors.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Agreements_With_Compradors.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Agreements_With_Compradors.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Administrative_State"
+		texturefile = "gfx/interface/goals/FNG/FNG_Administrative_State.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Administrative_State_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Administrative_State.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Administrative_State.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Administrative_State.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Rationalize_State_Capitalism"
+		texturefile = "gfx/interface/goals/FNG/FNG_Rationalize_State_Capitalism.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Rationalize_State_Capitalism_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Rationalize_State_Capitalism.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Rationalize_State_Capitalism.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Rationalize_State_Capitalism.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_New_Corporatism"
+		texturefile = "gfx/interface/goals/FNG/FNG_New_Corporatism.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_New_Corporatism_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_New_Corporatism.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_New_Corporatism.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_New_Corporatism.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Rule_Of_Native_Experts_And_Gentlemen"
+		texturefile = "gfx/interface/goals/FNG/FNG_Rule_Of_Native_Experts_And_Gentlemen.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Rule_Of_Native_Experts_And_Gentlemen_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Rule_Of_Native_Experts_And_Gentlemen.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Rule_Of_Native_Experts_And_Gentlemen.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Rule_Of_Native_Experts_And_Gentlemen.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Build_Organic_State"
+		texturefile = "gfx/interface/goals/FNG/FNG_Build_Organic_State.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Build_Organic_State_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Build_Organic_State.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Build_Organic_State.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Build_Organic_State.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Qingyun_Lan_Xi_Man_Man_Xi"
+		texturefile = "gfx/interface/goals/FNG/FNG_Qingyun_Lan_Xi_Man_Man_Xi.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Qingyun_Lan_Xi_Man_Man_Xi_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Qingyun_Lan_Xi_Man_Man_Xi.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Qingyun_Lan_Xi_Man_Man_Xi.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Qingyun_Lan_Xi_Man_Man_Xi.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Feng_Yong_Transcendent_Cabinet"
+		texturefile = "gfx/interface/goals/FNG/FNG_Feng_Yong_Transcendent_Cabinet.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Feng_Yong_Transcendent_Cabinet_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Feng_Yong_Transcendent_Cabinet.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Feng_Yong_Transcendent_Cabinet.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Feng_Yong_Transcendent_Cabinet.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Promote_Vocational_Education"
+		texturefile = "gfx/interface/goals/FNG/FNG_Promote_Vocational_Education.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Promote_Vocational_Education_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Promote_Vocational_Education.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Promote_Vocational_Education.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Promote_Vocational_Education.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Grant_Foreign_Concessions"
+		texturefile = "gfx/interface/goals/FNG/FNG_Grant_Foreign_Concessions.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Grant_Foreign_Concessions_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Grant_Foreign_Concessions.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Grant_Foreign_Concessions.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Grant_Foreign_Concessions.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Sound_Industrial_System"
+		texturefile = "gfx/interface/goals/FNG/FNG_Sound_Industrial_System.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Sound_Industrial_System_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Sound_Industrial_System.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Sound_Industrial_System.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Sound_Industrial_System.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_National_Security_Guarantee"
+		texturefile = "gfx/interface/goals/FNG/FNG_National_Security_Guarantee.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_National_Security_Guarantee_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_National_Security_Guarantee.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_National_Security_Guarantee.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_National_Security_Guarantee.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Enlightenment_Democracy_And_Neo_Confucianism"
+		texturefile = "gfx/interface/goals/FNG/FNG_Enlightenment_Democracy_And_Neo_Confucianism.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Enlightenment_Democracy_And_Neo_Confucianism_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Enlightenment_Democracy_And_Neo_Confucianism.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Enlightenment_Democracy_And_Neo_Confucianism.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Enlightenment_Democracy_And_Neo_Confucianism.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_State_Socialist_Economy"
+		texturefile = "gfx/interface/goals/FNG/FNG_State_Socialist_Economy.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_State_Socialist_Economy_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_State_Socialist_Economy.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_State_Socialist_Economy.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_State_Socialist_Economy.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_People_Are_Root_Of_State"
+		texturefile = "gfx/interface/goals/FNG/FNG_People_Are_Root_Of_State.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_People_Are_Root_Of_State_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_People_Are_Root_Of_State.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_People_Are_Root_Of_State.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_People_Are_Root_Of_State.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Launch_Literacy_Campaign"
+		texturefile = "gfx/interface/goals/FNG/FNG_Launch_Literacy_Campaign.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Launch_Literacy_Campaign_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Launch_Literacy_Campaign.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Launch_Literacy_Campaign.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Launch_Literacy_Campaign.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_North_South_Share_One_Path"
+		texturefile = "gfx/interface/goals/FNG/FNG_North_South_Share_One_Path.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_North_South_Share_One_Path_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_North_South_Share_One_Path.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_North_South_Share_One_Path.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_North_South_Share_One_Path.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+spriteType = {
+		name = "GFX_goal_FNG_Pull_One_Outline_All_Meshes_Open"
+		texturefile = "gfx/interface/goals/FNG/FNG_Pull_One_Outline_All_Meshes_Open.png"
+	}
+SpriteType = {
+		name = "GFX_goal_FNG_Pull_One_Outline_All_Meshes_Open_shine"
+		texturefile = "gfx/interface/goals/FNG/FNG_Pull_One_Outline_All_Meshes_Open.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Pull_One_Outline_All_Meshes_Open.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FNG/FNG_Pull_One_Outline_All_Meshes_Open.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+}
